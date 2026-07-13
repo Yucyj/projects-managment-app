@@ -1,0 +1,6 @@
+@pmo_HostAddress = http://localhost:5240
+
+GET {{pmo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
