@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pmo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9ec6f18fc8c0cb1925ee9e86fd8f907e0c94bb08")]
 [assembly: System.Reflection.AssemblyProductAttribute("pmo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pmo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

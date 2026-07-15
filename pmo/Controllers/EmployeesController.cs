@@ -1,6 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using ProjectManagement.Models;
+using pmo.Data;
+using pmo.Models.Dtos;
+using pmo.Models.Entities;
 
 namespace ProjectManagement.Controllers
 {
